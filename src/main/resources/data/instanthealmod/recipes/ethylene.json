@@ -1,0 +1,22 @@
+{
+  "type": "instanthealmod:reaction",
+  "ingredients": [
+    {
+      "item": "instanthealmod:instantrecoveryagents"
+    },
+    {
+      "item": "minecraft:diamond"
+    }
+  ],
+  "results":[
+    {
+      "item": "instanthealmod:instantrecoveryagents"
+    },
+    {
+      "item": "instanthealmod:heroitem"
+    }
+
+
+  ]
+
+}

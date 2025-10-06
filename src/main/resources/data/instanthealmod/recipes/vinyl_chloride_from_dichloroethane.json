@@ -1,0 +1,15 @@
+{
+  "type": "instanthealmod:pyrolysis",
+  "ingredient": {
+    "item": "instanthealmod:instantrecoveryagents"
+  },
+  "results": [
+    {
+      "item": "instanthealmod:instantrecoveryagents",
+      "count": 4
+    },
+    {
+      "item": "instanthealmod:instantrecoveryagents"
+    }
+  ]
+}

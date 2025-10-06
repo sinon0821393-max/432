@@ -1,0 +1,19 @@
+{
+  "type": "instanthealmod:distillation",
+  "ingredients": [
+    {
+      "item": "instanthealmod:fermented_liquid_bucket"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "results": [
+    {
+      "item": "instanthealmod:ethanol_bottle"
+    },
+    {
+      "item": "instanthealmod:ethanol_bottle"
+    }
+  ]
+}

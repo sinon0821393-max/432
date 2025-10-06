@@ -1,0 +1,16 @@
+{
+  "type": "instanthealmod:fermentation",
+  "ingredients": [
+    {
+      "item": "instanthealmod:heroitem"
+    }
+  ],
+  "results": [
+    {
+      "item": "instanthealmod:instantrecoveryagents"
+    },
+    {
+      "item": "instanthealmod:instantrecoveryagents"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "instanthealmod:reaction",
+  "ingredients": [
+    {
+      "item": "instanthealmod:heroitem"
+    },
+    {
+      "item": "instanthealmod:instantrecoveryagents"
+    }
+  ],
+  "results":[
+    {
+      "item": "instanthealmod:instantrecoveryagents"
+    },
+    {
+      "item": "instanthealmod:heroitem"
+    }
+
+
+  ]
+
+}

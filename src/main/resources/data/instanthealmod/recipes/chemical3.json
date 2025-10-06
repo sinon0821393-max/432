@@ -1,0 +1,17 @@
+{
+  "type": "instanthealmod:reaction",
+  "ingredients": [
+    {
+      "item": "minecraft:stone"
+    }
+  ],
+  "results":[
+    {
+      "item": "minecraft:diamond",
+      "count":3
+    }
+
+
+  ]
+
+}
